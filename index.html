@@ -65,6 +65,7 @@
   .section-head{text-align:center; margin-bottom:48px}
   .section-head h2{font-size:clamp(28px,4vw,48px); font-weight:700; letter-spacing:-.02em; margin-bottom:12px}
   .section-head p{font-size:17px; color:var(--label-2); max-width:560px; margin:0 auto}
+  .band{background:var(--bg-grouped)}
 
   /* ===== 滚动入场（IntersectionObserver 加 .in） ===== */
   .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s var(--ease), transform .7s var(--ease)}
@@ -189,6 +190,30 @@
   .app .ico{font-size:22px; font-weight:700; margin-bottom:6px}
   .app .nm{font-size:11.5px; color:var(--label-2)}
 
+  /* ===== 理念（三栏） ===== */
+  .values{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px}
+  .value{
+    background:var(--cell); border-radius:var(--radius); padding:30px 26px;
+    border:1px solid var(--separator);
+  }
+  .value .n{font-size:12px; color:var(--label-3); font-variant-numeric:tabular-nums; margin-bottom:10px}
+  .value h3{font-size:19px; font-weight:600; margin-bottom:8px}
+  .value p{font-size:14.5px; color:var(--label-2); line-height:1.7}
+
+  /* ===== 大引言 ===== */
+  .quote{max-width:760px; margin:0 auto; text-align:center; padding:24px 0}
+  .quote p{
+    font-size:clamp(22px,3.6vw,36px); font-weight:600; letter-spacing:-.02em;
+    line-height:1.35; color:var(--label);
+  }
+  .quote .qmark{font-size:54px; line-height:1; color:var(--separator); margin-bottom:8px}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:720px; margin:0 auto}
+  .faq-item{border-bottom:1px solid var(--separator); padding:20px 4px}
+  .faq-item h3{font-size:16px; font-weight:600; margin-bottom:6px}
+  .faq-item p{font-size:14px; color:var(--label-2); line-height:1.7}
+
   /* ===== 关于 ===== */
   .about-text{max-width:640px; margin:0 auto; text-align:center; font-size:16px; color:var(--label-2); line-height:1.8}
   .about-text strong{color:var(--label)}
@@ -270,7 +295,39 @@
   </div>
 </section>
 
-<section class="section" id="history" style="background:var(--bg-grouped)">
+<!-- 新增：理念 -->
+<section class="section band" id="values">
+  <div class="section-head reveal">
+    <h2>我们相信的事</h2>
+    <p>几句朴素的话，但每一条都算数。</p>
+  </div>
+  <div class="values">
+    <div class="value reveal">
+      <div class="n">01</div>
+      <h3>工具该安静</h3>
+      <p>不弹窗、不打扰、不替你决定。做完该做的事，然后退到一边。</p>
+    </div>
+    <div class="value reveal d1">
+      <div class="n">02</div>
+      <h3>本地优先</h3>
+      <p>数据留在你自己的机器上。没有账号，没有云端，没有监视。</p>
+    </div>
+    <div class="value reveal d2">
+      <div class="n">03</div>
+      <h3>少即是多</h3>
+      <p>功能不多，但每一个都打磨过。没有塞满的选项，没有多余的面板。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="philosophy">
+  <div class="quote reveal">
+    <div class="qmark">“</div>
+    <p>不做最多功能的那一个，做最经用的那一个。</p>
+  </div>
+</section>
+
+<section class="section band" id="history">
   <div class="section-head reveal">
     <h2>我们的故事</h2>
     <p>从一个想法，到一整个应用集。</p>
@@ -301,6 +358,11 @@
       <div class="t">Scary Sky 诞生</div>
       <div class="d">母品牌成立，Pure 成为它的第一个子品牌。</div>
     </div>
+    <div class="tl reveal d3">
+      <div class="date">2026 末</div>
+      <div class="t">Pure Pocket 加入</div>
+      <div class="d">移动端独立成子品牌 —— 手机、平板上的 Pure。</div>
+    </div>
   </div>
 </section>
 
@@ -321,7 +383,33 @@
   </div>
 </section>
 
-<section class="section" id="about" style="background:var(--bg-grouped)">
+<!-- 新增：FAQ -->
+<section class="section band" id="faq">
+  <div class="section-head reveal">
+    <h2>常见问题</h2>
+    <p>你可能想知道的事。</p>
+  </div>
+  <div class="faq">
+    <div class="faq-item reveal">
+      <h3>这些应用收费吗？</h3>
+      <p>不收费。没有订阅，没有内购，没有广告。</p>
+    </div>
+    <div class="faq-item reveal d1">
+      <h3>会不会收集我的数据？</h3>
+      <p>不会。应用纯本地运行，不联网也能用。</p>
+    </div>
+    <div class="faq-item reveal d2">
+      <h3>只做 Windows 吗？</h3>
+      <p>桌面端集中在 Pure 应用集；手机和平板在 Pure Pocket。</p>
+    </div>
+    <div class="faq-item reveal d3">
+      <h3>怎么反馈问题？</h3>
+      <p>每个应用的页面都有反馈入口；也可以发邮件到 <a href="mailto:scarysky@126.com" style="color:var(--label)">scarysky@126.com</a>。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
   <div class="section-head reveal">
     <h2>关于 Scary Sky</h2>
   </div>
@@ -333,7 +421,7 @@
 
 <footer>
   Copyright © 2026 Scary Sky. All rights reserved.<br>
-  <a href="https://pureapps.us.ci/">Pure 应用集</a>
+  <a href="https://pureapps.us.ci/">Pure 应用集</a> · <a href="https://purepocket.us.ci/">Pure Pocket</a>
 </footer>
 
 <script>
