@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -12,18 +12,18 @@
 <style>
   /* ===== 设计令牌（照 Apple 官网：白底黑字，无深色模式） ===== */
   :root{
-    /* 圣诞跨年主题 */
-    --label:#f3f6ff;
-    --label-2:rgba(243,246,255,.72);
-    --label-3:rgba(243,246,255,.45);
-    --separator:rgba(255,255,255,.12);
-    --bg:#0d1220;
-    --bg-grouped:#121a2e;
-    --cell:#182238;
-    --accent:#ffd479;
-    --accent-fill:#c03a2b;
-    --accent-text:#ffd479;
-    --btn-fg:#ffffff;
+    /* 春节主题 */
+    --label:#fff5e6;
+    --label-2:rgba(255,245,230,.75);
+    --label-3:rgba(255,245,230,.45);
+    --separator:rgba(255,200,120,.18);
+    --bg:#8f1d14;
+    --bg-grouped:#a3261b;
+    --cell:#b83022;
+    --accent:#ffd88a;
+    --accent-fill:#ffd88a;
+    --accent-text:#ffe9c2;
+    --btn-fg:#8f1d14;
     --radius:18px;
     --ease:cubic-bezier(.22,1,.36,1);
     --max:1080px;
@@ -326,7 +326,8 @@
   <div class="nav-inner">
     <span class="nav-brand">Scary Sky</span>
     <ul class="nav-links">
-      <li><a href="#brands">品牌</a></li>
+      <li><a href="#pureui">PUREUI</a></li>
+    <li><a href="#brands">品牌</a></li>
       <li><a href="#history">历史</a></li>
       <li><a href="#apps">应用</a></li>
       <li><a href="#about">关于</a></li>
@@ -335,21 +336,21 @@
 </nav>
 
 <div class="countdown" id="yearCountdown">
-  <div class="cd-label">⭐ 距 <span id="cdYear">2027</span> 年还有</div>
+  <div class="cd-label">🧧 距 <span id="cdYear">2027</span> 年春节还有</div>
   <div class="cd-boxes">
     <div class="cd-box"><div class="n" id="cdD">0</div><div class="u">天</div></div>
     <div class="cd-box"><div class="n" id="cdH">0</div><div class="u">时</div></div>
     <div class="cd-box"><div class="n" id="cdM">0</div><div class="u">分</div></div>
     <div class="cd-box"><div class="n" id="cdS">0</div><div class="u">秒</div></div>
   </div>
-  <div class="cd-sub">限时 —— 跨年倒计时</div>
+  <div class="cd-sub">新春 —— 春节倒计时</div>
 </div>
 
 <script>
 (function(){
   var el = document.getElementById('yearCountdown');
   if (!el) return;
-  var target = new Date(new Date().getFullYear() + 1, 0, 1, 0, 0, 0);
+  var target = new Date('2027-02-06T00:00:00');
   document.getElementById('cdYear').textContent = target.getFullYear();
   function pad(n){ return n < 10 ? '0' + n : '' + n; }
   function tick(){
@@ -419,6 +420,46 @@
       <p>装在口袋里的 Pure —— 手机、平板上的 Pure，为触屏和移动场景重新打磨。</p>
       <span class="more">前往 Pure Pocket</span>
     </a>
+  </div>
+</section>
+
+<!-- 新增：PUREUI 设计语言 -->
+<section class="section band" id="pureui">
+  <div class="section-head reveal">
+    <h2>PUREUI</h2>
+    <p>我们整套 Pure 应用统一的设计语言。</p>
+  </div>
+  <div class="values">
+    <div class="value reveal">
+      <div class="n">01</div>
+      <h3>冷蓝极简</h3>
+      <p>一个主色，其余全部中性灰阶。不堆颜色，不玩花活。</p>
+    </div>
+    <div class="value reveal d1">
+      <div class="n">02</div>
+      <h3>大留白</h3>
+      <p>留白是呼吸，不是浪费。首屏别塞满。</p>
+    </div>
+    <div class="value reveal d2">
+      <div class="n">03</div>
+      <h3>克制</h3>
+      <p>少即是多。一个页面只讲一件事。</p>
+    </div>
+    <div class="value reveal">
+      <div class="n">04</div>
+      <h3>高可读性优先</h3>
+      <p>字要看得清，数字要对得齐。可读性永远压过「好看」。</p>
+    </div>
+    <div class="value reveal d1">
+      <div class="n">05</div>
+      <h3>纯本地工具气质</h3>
+      <p>数据来自本机，界面老实，不装。不做「智能分析」入口。</p>
+    </div>
+    <div class="value reveal d2">
+      <div class="n">06</div>
+      <h3>诚实</h3>
+      <p>数字不编：没有就给「-」，不凑假数据。</p>
+    </div>
   </div>
 </section>
 
