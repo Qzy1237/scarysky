@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 160" width="512" height="160">
+  <!-- Scary Sky 文字版：深色字 + 右上角蓝色四角星 -->
+  <text x="40" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Arial, sans-serif"
+        font-size="96" font-weight="700" letter-spacing="-2" fill="#0c1018">Scary Sky</text>
+  <!-- 四角星（闪光） -->
+  <path d="M452 30 Q452 58 480 58 Q452 58 452 86 Q452 58 424 58 Q452 58 452 30 Z"
+        fill="#6E9BFF"/>
+</svg>
